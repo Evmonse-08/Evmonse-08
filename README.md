@@ -1,16 +1,16 @@
-## Hi there 👋
+# ¡Hola! 
+# Soy Evelyn Monserrath Hernandez Gonzalez #
 
-<!--
-**Evmonse-08/Evmonse-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de ingeniería en computacion
 
-Here are some ideas to get you started:
+## Tecnologías e Intereses
+* **Lenguajes:** Python, C++
+* **Áreas de interés:** Desarrollo web, Ciberseguridad
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Metas Académicas y Profesionales
+* Completar mis proyectos universitarios 
+* Construir un portafolio sólido 
+
+## Cómo contactarme
+* monseev08@gmail.com
+* https://www.linkedin.com/in/evelyn-monserrath-hern%C3%A1ndez-gonz%C3%A1lez-62663443b/
